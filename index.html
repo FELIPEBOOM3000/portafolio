@@ -311,6 +311,35 @@
   .demo-note{display:flex;align-items:center;gap:6px;font-size:10.5px;color:var(--muted);font-weight:600}
   .demo-note svg{width:13px;height:13px;flex:none;color:var(--muted)}
 
+  /* ---------- Video demo ---------- */
+  #video{padding-top:0}
+  .video-demo{
+    position:relative;overflow:hidden;border-radius:24px;
+    padding:clamp(22px,3.2vw,40px);
+    background:
+      radial-gradient(720px 340px at 88% 0%,rgba(37,99,235,.28),transparent 62%),
+      radial-gradient(560px 300px at 0% 100%,rgba(22,163,74,.16),transparent 60%),
+      linear-gradient(155deg,#080D18,#0B1220 58%,#0F1B31);
+    border:1px solid rgba(255,255,255,.1);
+    box-shadow:0 34px 80px rgba(2,6,23,.28);
+  }
+  .video-head{display:flex;align-items:flex-end;justify-content:space-between;gap:26px;flex-wrap:wrap}
+  .video-head .kicker{color:#7DD3FC}
+  .video-head h2{color:#fff;max-width:620px}
+  .video-head p{color:#94A3B8;margin-top:12px;max-width:600px;font-size:14.5px;line-height:1.65}
+  .video-frame{
+    position:relative;margin-top:28px;border-radius:16px;overflow:hidden;
+    background:#05080F;border:1px solid rgba(255,255,255,.1);
+    box-shadow:0 24px 60px rgba(0,0,0,.45);
+  }
+  .video-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#05080F}
+  .video-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:18px}
+  .video-foot .note{display:flex;align-items:center;gap:8px;color:#94A3B8;font-size:12.5px;font-weight:600}
+  .video-foot .note b{color:#E2E8F0}
+  .video-foot .note i{width:7px;height:7px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 4px rgba(34,197,94,.18);flex:none}
+  .btn-dark{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#E2E8F0}
+  .btn-dark:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);transform:translateY(-1px)}
+
   /* Preview del sistema */
   .tech-preview{background:linear-gradient(145deg,#0B1220,#12203A);display:grid;place-items:center;padding:17px}
   .tech-window{
@@ -555,6 +584,7 @@
     </a>
     <div class="nav-links">
       <a href="#demos">Demos</a>
+      <a href="#video">Video demo</a>
       <a href="#proceso">Cómo trabajo</a>
       <a href="#planes">Planes</a>
       <a href="#preguntas">Preguntas</a>
@@ -762,6 +792,35 @@
     </div>
   </section>
 
+  <!-- VIDEO -->
+  <section class="section" id="video">
+    <div class="wrap">
+      <div class="video-demo reveal">
+        <div class="video-head">
+          <div>
+            <span class="kicker">Video demo · 43 s</span>
+            <h2>Mira el flujo completo, sin cortes.</h2>
+            <p>Un cliente entra al catálogo, elige dos productos, deja sus datos y el pedido le llega completo a tu WhatsApp. Esto es lo que montaría en tu negocio.</p>
+          </div>
+          <a class="btn btn-dark btn-sm" href="assets/video/demo-mayorista.mp4" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+            Descargar video
+          </a>
+        </div>
+        <div class="video-frame">
+          <video controls preload="metadata" playsinline poster="assets/video/poster.jpg" aria-label="Demo: un cliente arma su pedido y le llega por WhatsApp">
+            <source src="assets/video/demo-mayorista.mp4" type="video/mp4">
+            Tu navegador no puede reproducir el video. <a href="assets/video/demo-mayorista.mp4">Descárgalo aquí</a>.
+          </video>
+        </div>
+        <div class="video-foot">
+          <span class="note"><i></i>Video sin audio · <b>proyecto de práctica</b>, no un cliente real</span>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/573227495437" data-demo target="_blank" rel="noopener">Quiero esto en mi negocio</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- PROCESO -->
   <section class="section process" id="proceso">
     <div class="wrap">
@@ -932,6 +991,7 @@
     <div class="footer-col">
       <strong>Explorar</strong>
       <a href="#demos">Demos</a>
+      <a href="#video">Video demo</a>
       <a href="#proceso">Cómo trabajo</a>
       <a href="#planes">Planes</a>
     </div>
