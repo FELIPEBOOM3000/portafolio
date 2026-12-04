@@ -312,7 +312,7 @@
   .demo-note svg{width:13px;height:13px;flex:none;color:var(--muted)}
 
   /* ---------- Video demo ---------- */
-  #video{padding-top:0}
+  #video{padding-top:0;scroll-margin-top:78px}
   .video-demo{
     position:relative;overflow:hidden;border-radius:24px;
     padding:clamp(22px,3.2vw,40px);
@@ -339,6 +339,20 @@
   .video-foot .note i{width:7px;height:7px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 4px rgba(34,197,94,.18);flex:none}
   .btn-dark{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#E2E8F0}
   .btn-dark:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);transform:translateY(-1px)}
+  .video-demo + .video-demo{margin-top:26px}
+  #video-miau{scroll-margin-top:86px}
+  .video-demo.cat{
+    background:
+      radial-gradient(720px 360px at 86% 0%,rgba(201,85,47,.42),transparent 64%),
+      radial-gradient(560px 320px at 2% 100%,rgba(201,162,39,.18),transparent 62%),
+      linear-gradient(155deg,#1A0F0A,#2B1D16 56%,#3C2418);
+    border-color:rgba(240,217,152,.2);
+  }
+  .video-demo.cat .kicker{color:#F0D998}
+  .video-demo.cat .video-head h2 em{font-style:italic;color:#F0D998}
+  .video-demo.cat .video-foot .note i{background:#E98A63;box-shadow:0 0 0 4px rgba(233,138,99,.18)}
+  .video-demo.cat .btn-miau{background:linear-gradient(135deg,#C9552F,#A84121);border:1px solid rgba(255,255,255,.16);color:#fff;box-shadow:0 10px 26px -12px rgba(201,85,47,.9)}
+  .video-demo.cat .btn-miau:hover{filter:brightness(1.07);transform:translateY(-1px)}
 
   /* Preview del sistema */
   .tech-preview{background:linear-gradient(145deg,#0B1220,#12203A);display:grid;place-items:center;padding:17px}
@@ -584,7 +598,7 @@
     </a>
     <div class="nav-links">
       <a href="#demos">Demos</a>
-      <a href="#video">Video demo</a>
+      <a href="#video">Videos demo</a>
       <a href="#proceso">Cómo trabajo</a>
       <a href="#planes">Planes</a>
       <a href="#preguntas">Preguntas</a>
@@ -674,7 +688,7 @@
       <div class="section-head reveal">
         <span class="kicker">Demos</span>
         <h2>Cosas que ya están funcionando.</h2>
-        <p>No te muestro capturas de plantillas. Estas son páginas y sistemas que construí. Una la puedes abrir ahora mismo; las otras te las muestro en una llamada.</p>
+        <p>No te muestro capturas de plantillas. Estas son páginas y sistemas que construí. Miau es una demo completa que puedes abrir ahora; los demás te los muestro en una llamada o en los videos.</p>
       </div>
 
       <div class="demo-grid">
@@ -686,7 +700,7 @@
               <div class="browser-bar"><i></i><i></i><i></i><span>miaubistro.co</span></div>
               <img src="assets/miau.jpg" alt="Captura del sitio Miau Bistró: un cat café en Medellín" loading="lazy" decoding="async">
             </div>
-            <span class="badge live">En vivo</span>
+            <span class="badge live">Demo en vivo</span>
           </div>
           <div class="demo-body">
             <h3>Miau Bistró</h3>
@@ -694,9 +708,13 @@
             <div class="tags">
               <span class="tag">Sitio completo</span>
               <span class="tag">Reservas</span>
-              <span class="tag green">En vivo</span>
+              <span class="tag slate">Demo</span>
             </div>
             <div class="demo-actions">
+              <a class="btn btn-ghost btn-sm" href="#video-miau">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5 11 7-11 7V5Z"/></svg>
+                Ver video
+              </a>
               <a class="btn btn-primary btn-sm" href="https://felipeboom3000.github.io/restaurante-gatos/" target="_blank" rel="noopener">
                 Abrir sitio
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
@@ -704,7 +722,7 @@
             </div>
             <span class="demo-note">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-              Diseño y desarrollo propio
+              Sitio de demostración · Diseño y desarrollo propio
             </span>
           </div>
         </article>
@@ -816,6 +834,30 @@
         <div class="video-foot">
           <span class="note"><i></i>Video sin audio · <b>proyecto de práctica</b>, no un cliente real</span>
           <a class="btn btn-wa btn-sm" href="https://wa.me/573227495437" data-demo target="_blank" rel="noopener">Quiero esto en mi negocio</a>
+        </div>
+      </div>
+
+      <div class="video-demo cat reveal" id="video-miau">
+        <div class="video-head">
+          <div>
+            <span class="kicker">Video demo · 1:19</span>
+            <h2>Un gato te explica la página.<em> Bigotes toma el control.</em></h2>
+            <p>El director de ceremonias de Miau Bistró recorre la casa, el menú felino, la gatoteca y el formulario de reserva. Voz, burbujas y el sitio real de fondo.</p>
+          </div>
+          <a class="btn btn-miau btn-sm" href="assets/video/demo-miau.mp4" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+            Descargar video
+          </a>
+        </div>
+        <div class="video-frame">
+          <video controls preload="metadata" playsinline poster="assets/video/poster-miau.jpg" aria-label="Demo: Bigotes, un gato, explica el sitio Miau Bistró">
+            <source src="assets/video/demo-miau.mp4" type="video/mp4">
+            Tu navegador no puede reproducir el video. <a href="assets/video/demo-miau.mp4">Descárgalo aquí</a>.
+          </video>
+        </div>
+        <div class="video-foot">
+          <span class="note"><i></i>Con voz y música · <b>sitio de demostración</b>, no un negocio real</span>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/573227495437" data-demo target="_blank" rel="noopener">Quiero un video así</a>
         </div>
       </div>
     </div>
@@ -991,7 +1033,7 @@
     <div class="footer-col">
       <strong>Explorar</strong>
       <a href="#demos">Demos</a>
-      <a href="#video">Video demo</a>
+      <a href="#video">Videos demo</a>
       <a href="#proceso">Cómo trabajo</a>
       <a href="#planes">Planes</a>
     </div>
