@@ -354,6 +354,82 @@
   .video-demo.cat .btn-miau{background:linear-gradient(135deg,#C9552F,#A84121);border:1px solid rgba(255,255,255,.16);color:#fff;box-shadow:0 10px 26px -12px rgba(201,85,47,.9)}
   .video-demo.cat .btn-miau:hover{filter:brightness(1.07);transform:translateY(-1px)}
 
+  /* ---------- Lab: conserje digital ---------- */
+  #lab{padding-top:0;scroll-margin-top:78px}
+  .lab-card{
+    display:grid;grid-template-columns:1.04fr .96fr;
+    overflow:hidden;background:#fff;border:1px solid var(--line);
+    border-radius:26px;box-shadow:var(--shadow);
+  }
+  .lab-copy{padding:clamp(26px,4vw,46px);display:flex;flex-direction:column;align-items:flex-start}
+  .lab-copy .kicker{margin-bottom:12px}
+  .lab-copy h2{font-size:clamp(27px,3.4vw,41px);line-height:1.05}
+  .lab-copy h2 em{font-style:normal;color:var(--blue)}
+  .lab-copy > p{margin-top:13px;max-width:500px;font-size:14px;line-height:1.65;color:var(--soft-muted)}
+  .lab-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+  .lab-tags span{
+    padding:5px 9px;border-radius:999px;background:#F1F5F9;border:1px solid var(--line);
+    font-size:9.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#334155;
+  }
+  .lab-tags span:nth-child(2){background:var(--blue-soft);border-color:#DBEAFE;color:#1E3A8A}
+  .lab-tags span:nth-child(3){background:var(--green-soft);border-color:#BBF7D0;color:#166534}
+  .lab-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:22px}
+  .lab-note{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:700;color:var(--muted)}
+  .lab-note::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(22,163,74,.14)}
+  .lab-honest{margin-top:16px;padding-top:14px;border-top:1px dashed #E2E8F0;max-width:510px;font-size:10.5px;line-height:1.55;color:var(--muted)}
+  .lab-honest b{color:var(--soft-muted)}
+
+  .lab-preview{
+    position:relative;min-height:430px;padding:30px 26px;
+    display:grid;place-items:center;overflow:hidden;
+    background:
+      radial-gradient(430px 290px at 86% 0%,rgba(201,85,47,.52),transparent 64%),
+      radial-gradient(360px 250px at 0% 100%,rgba(201,162,39,.18),transparent 60%),
+      linear-gradient(150deg,#1A0F0A,#2B1D16 58%,#3C2418);
+  }
+  .lab-preview::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;
+    background-image:
+      linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);
+    background-size:36px 36px;
+    -webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000,transparent 78%);
+    mask-image:radial-gradient(ellipse at 50% 40%,#000,transparent 78%);
+  }
+  .mini-chat{
+    position:relative;z-index:1;width:100%;max-width:326px;
+    background:#FBF6EC;border:1px solid rgba(255,255,255,.16);border-radius:18px;
+    overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.42);
+  }
+  .mini-head{display:flex;align-items:center;gap:9px;padding:10px 12px;background:#2A1D17;color:#fff}
+  .mini-head img{width:30px;height:30px;border-radius:50%;object-fit:cover;border:1.5px solid rgba(255,255,255,.2)}
+  .mini-head div{min-width:0;line-height:1.15}
+  .mini-head b{display:block;font-size:11px}
+  .mini-head span{display:block;margin-top:2px;font-size:8px;color:#D8C6B4}
+  .mini-head i{margin-left:auto;font-style:normal;font-size:8px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#7FC486;white-space:nowrap}
+  .mini-head i::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:#7FC486;margin-right:4px;vertical-align:1px}
+  .mini-body{
+    padding:11px;display:flex;flex-direction:column;gap:7px;
+    background:radial-gradient(200px 120px at 100% 0%,rgba(201,162,39,.08),transparent 70%),#FBF6EC;
+  }
+  .mini-msg{max-width:88%;padding:7px 9px;border-radius:10px 10px 10px 3px;background:#fff;border:1px solid #E7D9C6;font-size:9.5px;line-height:1.4;color:#2A1D17}
+  .mini-msg.user{align-self:flex-end;background:#B84A26;border-color:#B84A26;color:#fff;border-radius:10px 10px 3px 10px}
+  .mini-chips{display:flex;flex-wrap:wrap;gap:4px}
+  .mini-chips span{padding:4px 7px;border-radius:999px;background:#fff;border:1px solid #D8C6AE;font-size:8px;font-weight:800;color:#2A1D17}
+  .mini-lead{display:flex;flex-direction:column;gap:2px;padding:8px;background:#EDF4E8;border:1px solid #D8E6D1;border-radius:9px}
+  .mini-lead span{font-size:7.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#4E6548}
+  .mini-lead b{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:9px;letter-spacing:.12em;color:#2A1D17}
+  .mini-lead small{font-size:8px;color:#75614E}
+  .mini-input{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;background:#fff;border-top:1px solid #E7D9C6;font-size:8.5px;color:#A38C77}
+  .mini-input span{width:20px;height:20px;border-radius:6px;background:#B84A26;color:#fff;display:grid;place-items:center;font-size:11px;font-weight:800}
+  .lab-float{
+    position:absolute;z-index:2;top:22px;right:22px;
+    padding:6px 10px;border-radius:999px;background:rgba(255,249,239,.94);
+    color:#9E3B1E;font-size:9.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+  }
+  .lab-float::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#16A34A;margin-right:5px;vertical-align:1px}
+
   /* Preview del sistema */
   .tech-preview{background:linear-gradient(145deg,#0B1220,#12203A);display:grid;place-items:center;padding:17px}
   .tech-window{
@@ -568,6 +644,9 @@
     .plan-grid{grid-template-columns:1fr}
     .plan.feature{order:-1}
     .faq-grid{grid-template-columns:1fr;gap:24px}
+    .lab-card{grid-template-columns:1fr}
+    .lab-copy{padding:34px 28px}
+    .lab-preview{min-height:400px;padding:28px 20px}
   }
   @media (max-width:680px){
     .section{padding:56px 0}
@@ -580,6 +659,12 @@
     .final-actions small{width:100%}
     .strip-inner{justify-content:flex-start}
     .phone-stage{padding-bottom:44px}
+    .lab-copy{padding:28px 22px}
+    .lab-preview{min-height:380px;padding:24px 16px}
+    .mini-chat{max-width:300px}
+    .lab-actions{width:100%}
+    .lab-actions .btn{width:100%}
+    .lab-note{width:100%}
   }
 </style>
 </head>
@@ -599,6 +684,7 @@
     <div class="nav-links">
       <a href="#demos">Demos</a>
       <a href="#video">Videos demo</a>
+      <a href="#lab">Lab</a>
       <a href="#proceso">Cómo trabajo</a>
       <a href="#planes">Planes</a>
       <a href="#preguntas">Preguntas</a>
@@ -863,6 +949,54 @@
     </div>
   </section>
 
+  <!-- LAB -->
+  <section class="section" id="lab">
+    <div class="wrap">
+      <div class="lab-card reveal">
+        <div class="lab-copy">
+          <span class="kicker">Lab · Automatización</span>
+          <h2>Un conserje que atiende, agenda y <em>captura el lead</em>.</h2>
+          <p>No todo es una página. También puedo montar un conserje digital que responde dudas, muestra tu menú, presenta a tu equipo y toma reservas mientras tú no estás. Pruébalo: habla con Bigotes.</p>
+          <div class="lab-tags">
+            <span>Respuestas guiadas</span>
+            <span>Reserva con código</span>
+            <span>Lead al negocio</span>
+          </div>
+          <div class="lab-actions">
+            <a class="btn btn-primary" href="lab/conserje/">
+              Abrir el conserje
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <span class="lab-note">Demo interactiva · sin instalar nada</span>
+          </div>
+          <p class="lab-honest"><b>Honesto:</b> usa respuestas guiadas con datos de la demo de Miau, no IA generativa. Así no inventa precios ni horarios. La misma experiencia se puede conectar a WhatsApp o correo.</p>
+        </div>
+        <div class="lab-preview" aria-hidden="true">
+          <div class="lab-float">Atiende 24/7</div>
+          <div class="mini-chat">
+            <div class="mini-head">
+              <img src="lab/conserje/bigotes.jpg" alt="" loading="lazy" width="30" height="30">
+              <div><b>Bigotes</b><span>Conserje de Miau</span></div>
+              <i>En línea</i>
+            </div>
+            <div class="mini-body">
+              <div class="mini-msg">Miau 👋 ¿Te muestro el menú o te tomo una reserva?</div>
+              <div class="mini-msg user">Quiero reservar para 2</div>
+              <div class="mini-msg">Perfecto. ¿Qué día te queda bien?</div>
+              <div class="mini-chips"><span>sáb 5 dic</span><span>7:00 p. m.</span></div>
+              <div class="mini-lead">
+                <span>✓ Lead capturado</span>
+                <b>MB-7K2P9</b>
+                <small>2 personas · sáb 5 dic · 7:00 p. m.</small>
+              </div>
+            </div>
+            <div class="mini-input">Escribe un mensaje… <span>→</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- PROCESO -->
   <section class="section process" id="proceso">
     <div class="wrap">
@@ -1034,6 +1168,7 @@
       <strong>Explorar</strong>
       <a href="#demos">Demos</a>
       <a href="#video">Videos demo</a>
+      <a href="#lab">Lab</a>
       <a href="#proceso">Cómo trabajo</a>
       <a href="#planes">Planes</a>
     </div>
